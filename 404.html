@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Page Not Found</title>
+    <script type="text/javascript">
+      // 주소 다시 고쳐서 index.html로 리다이렉트
+      (function(l) {
+        var redirect = '/' + l.pathname.split('/').slice(2).join('/');
+        if (redirect) {
+          window.location.replace('/react-portfolio/' + '#' + redirect);
+        }
+      })(window.location);
+    </script>
+  </head>
+  <body>
+  </body>
+</html>
+
